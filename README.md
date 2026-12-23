@@ -3,7 +3,7 @@
 
 ## About
 
-ExamSathi ("exam companion") is a full-stack web application split into a `client` (frontend) and a `server` (backend).
+ExamSathi ("exam companion") is a full-stack web application.
 
 
 
